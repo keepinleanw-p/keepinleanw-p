@@ -2,7 +2,7 @@
   <img src="./cover.jpg" alt="Sippinglean: developer, open source, HTML, CSS and TypeScript" width="100%">
 </p>
 
-# Hi, I'm sippinglean (lean for friends) 👋
+# Hi, I'm sippinglean (Lean for friends) 👋
 
 **Web & desktop app developer · Programming student at UTN Buenos Aires, Argentina**
 
