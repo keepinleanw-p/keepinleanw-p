@@ -58,7 +58,7 @@ A website that shows what happened on today's date in Argentine history. Every e
 
 Have a project in mind, or want to build something together? Write to me.
 
-- 📧 [sippinglean.dev@gmail.com](mailto:sippinglean.dev@gmail.com)
+- 📧 [keepinlean.dev@gmail.com](mailto:keepinlean.dev@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/leandro-paulino-102a13201/)
 
 ---
