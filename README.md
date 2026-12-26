@@ -12,13 +12,13 @@ I'm Leandro Paulino. I design and build e-commerce stores, websites, landing pag
 
 ## 📌 Projects
 
-### [Bea Productos](https://www.beaproductos.com.ar) · live
+### [Bea Productos](https://www.beaproductos.com.ar) 
 
 <a href="https://www.beaproductos.com.ar">
   <img src="assets/bea-productos.jpg" alt="Home page of Bea Productos, an online store for cleaning products" width="520">
 </a>
 
-My first website in production: an e-commerce store for a cleaning products supplier in San Justo, Buenos Aires. Customers build their order on the site and send it straight to the shop on WhatsApp, where payment and delivery are arranged.
+An e-commerce store for a cleaning products supplier in San Justo, Buenos Aires. Customers build their order on the site and send it straight to the shop on WhatsApp, where payment and delivery are arranged.
 
 - 🛒 **Shopping cart** that saves the order between visits and tracks progress towards the minimum purchase
 - 💬 **WhatsApp checkout** that opens a chat with the full order already written
