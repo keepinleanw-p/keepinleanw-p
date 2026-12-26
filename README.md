@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./cover.jpg" alt="KeepinLean: developer, open source, HTML, CSS and TypeScript" width="100%">
-</p>
 
 # Hi there, I'm KeepinLean (Lean for friends) 👋
 
