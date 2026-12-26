@@ -1,39 +1,43 @@
 <p align="center">
-  <img src="./cover.jpg" alt="Sippinglean: developer, open source, HTML, CSS and TypeScript" width="100%">
+  <img src="./cover.jpg" alt="KeepinLean: developer, open source, HTML, CSS and TypeScript" width="100%">
 </p>
 
-# Hi there, I'm sippinglean (Lean for friends) 👋
+# Hi there, I'm KeepinLean (Lean for friends) 👋
 
 **Web & desktop app developer · Programming student at UTN Buenos Aires, Argentina**
 
-I build websites and desktop apps, and I like projects with a visual idea behind them, such as a manga shelf whose volumes open like real books.
+I'm Leandro Paulino. I design and build e-commerce stores, websites, landing pages and desktop apps, always tailored to each client. I like projects with a visual idea behind them, such as a manga shelf whose volumes open like real books.
 
 - 🔭 Working on **Manga Library**
 - 🎓 Studying the *Tecnicatura en Programación* at UTN
-- 💼 Available for freelance websites and small apps
+- 💼 Available for freelance work, worldwide
 - 💬 Spanish (native) · English (advanced)
 
 ## 📌 Projects
 
-### [Manga Library](https://github.com/sippingleanw-p/manga-library) · beta
+### [Manga Library](https://github.com/keepinleanw-p/manga-library) · beta
 
-<a href="https://github.com/sippingleanw-p/manga-library">
-  <img src="https://raw.githubusercontent.com/sippingleanw-p/manga-library/main/docs/banner.png" alt="Manga Library: your manga, on a shelf you can open" width="520">
+<a href="https://github.com/keepinleanw-p/manga-library">
+  <img src="https://raw.githubusercontent.com/keepinleanw-p/manga-library/main/docs/banner.png" alt="Manga Library: your manga, on a shelf you can open" width="520">
 </a>
 
 A Windows app that turns the manga and comics you already own into volumes on a shelf, and opens them as 3D books you can page through. It reads PDF, CBR and CBZ, works offline and never downloads content.
 
 `TypeScript` `Electron` `React` `Three.js`
 
-**[View the code →](https://github.com/sippingleanw-p/manga-library)**
+**[View the code →](https://github.com/keepinleanw-p/manga-library)**
 
 ### The Vault Archive · soon
 
-A vault for the songs I love. The plan is to grow it into a forum where people can review and discuss music.
+A 3D room with my favourite records. Walk up to the cabinet, pull a vinyl out of the crate and read its review.
+
+`Three.js` `JavaScript` `Vite`
 
 ### Argentina en el Tiempo · soon
 
-A website that shows what happened on today's date in Argentine history, with more ways to explore the country's past.
+A website that shows what happened on today's date in Argentine history. Every event shows its sources, and you can follow it by date, by person or along the timeline.
+
+`Next.js` `TypeScript` `SQLite`
 
 ## 🛠️ Languages & tools
 
@@ -54,7 +58,7 @@ A website that shows what happened on today's date in Argentine history, with mo
 
 Have a project in mind, or want to build something together? Write to me.
 
-- 📧 [leandromartinpaulino09@gmail.com](mailto:leandromartinpaulino09@gmail.com)
+- 📧 [sippinglean.dev@gmail.com](mailto:sippinglean.dev@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/leandro-paulino-102a13201/)
 
 ---
