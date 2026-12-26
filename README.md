@@ -27,7 +27,6 @@ An e-commerce store for a cleaning products supplier in San Justo, Buenos Aires.
 
 `HTML` `CSS` `JavaScript` `Node.js`
 
-**[Visit the store →](https://www.beaproductos.com.ar)**
 
 ### [Manga Library](https://github.com/keepinleanw-p/manga-library) · beta
 
